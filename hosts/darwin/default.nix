@@ -52,6 +52,7 @@
       "raycast"
       "wezterm"
       "ghostty"
+      "rex-app"
       "visual-studio-code"
       "intellij-idea"
       "zed"
