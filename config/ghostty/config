@@ -9,6 +9,7 @@ theme = gruvbox
 font-family = Hack Nerd Font Mono
 font-family = Hiragino Sans
 font-size = 15
+font-thicken = true
 
 # background
 background-opacity = 1.0
