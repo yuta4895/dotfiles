@@ -159,6 +159,10 @@
     enable = true;
   };
 
+  programs.codex = {
+    enable = true;
+  };
+
   programs.k9s = {
     enable = true;
     settings.k9s = {
